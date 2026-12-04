@@ -3,8 +3,17 @@
   "items": [
     {
       "category": "Personal Project",
+      "title": "DocScan",
+      "desc": "เว็บแอปถ่ายรูป / อัปโหลดเอกสาร สแกนเอกสารเป็นข้อความ (OCR) เก็บในบัญชีของแต่ละ User",
+      "tag": "JavaScript / CSS / SQL / HTML",
+      "image": "/assets/uploads/DocScan.png",
+      "link": "https://docs-scan-taupe.vercel.app/",
+      "linkLabel": "Live Demo"
+    },
+    {
+      "category": "Personal Project",
       "title": "Fit-Plan",
-      "desc": "เว็บแอปแบบ static (HTML + CSS + JavaScript)\nระบบที่ใช้สำหรับจดบันทึกข้อมูลเกี่ยวกับการพัฒนาหรือดูแลสุขภาพ \nสามารถตั้งแผน รวมถึงตารางการออกกำลังกายได้\nมี 5 เมนู: ภาพรวม, การกิน, เช็คลิสต์, ท่าเวท, ติดตามผล (ปี 2026)",
+      "desc": "เว็บแอปแบบ static (HTML + CSS + JavaScript)\nระบบที่ใช้สำหรับจดบันทึกข้อมูลเกี่ยวกับการพัฒนาหรือดูแลสุขภาพ สามารถตั้งแผน รวมถึงตารางการออกกำลังกายได้ มี 5 เมนู: ภาพรวม, การกิน, เช็คลิสต์, ท่าเวท, ติดตามผล (ปี 2026)",
       "tag": "JavaScript / CSS / SQL / HTML",
       "image": "/assets/uploads/Fit-Plan.png",
       "link": "https://fit-plan-cloud.vercel.app/",
